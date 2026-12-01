@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Profile telemetry: based in Bangkok, KMUTNB, Biomedical Engineering, 4 programming languages, 7 clinical instruments, focus on AI and machine learning.">
+<style>
+.frame{animation:fade 1s ease-out both}
+.orbit{stroke-dasharray:774;animation:draw 2.8s cubic-bezier(0.16, 1, 0.3, 1) .4s both}
+.orbit-fill{animation:fade 1.2s ease-out 2.4s both}
+.peak{animation:fade .6s ease-out 2.6s both}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out 3s infinite}
+.ro{animation:rise .9s cubic-bezier(0.16, 1, 0.3, 1) both}
+.seg{transform-box:fill-box;transform-origin:left center;animation:grow 1s cubic-bezier(0.16, 1, 0.3, 1) both}
+.scan{animation:scan 2.2s cubic-bezier(.4,0,.2,1) .2s both}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:774}}
+@keyframes ping{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes scan{0%{opacity:.9;transform:translateX(0)}85%{opacity:.5}100%{opacity:0;transform:translateX(1160px)}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+  <linearGradient id="scanTrail" x1="0" x2="1"><stop offset="0" stop-color="#0b5cad" stop-opacity="0"/><stop offset="1" stop-color="#0b5cad" stop-opacity="0.35"/></linearGradient>
+</defs>
+<g class="frame">
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="14" fill="#f3f1ec" stroke="#d6d9df"/>
+  <path d="M14 36V14H36 M1164 14H1186V36 M1186 404V426H1164 M36 426H14V404" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="40" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#0b5cad">MISSION TELEMETRY</text>
+  <text x="1160" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#5a6070">KMUTNB  ·  @WINCPV2</text>
+  <line x1="40" y1="66" x2="1160" y2="66" stroke="#d6d9df"/>
+  <circle cx="236" cy="244" r="44" fill="none" stroke="#d6d9df"/><circle cx="236" cy="244" r="88" fill="none" stroke="#d6d9df"/><circle cx="236" cy="244" r="132" fill="none" stroke="#d6d9df"/>
+  <text x="236" y="418" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2" fill="#5a6070">BIOMEDICAL × AI</text>
+  <text x="470" y="340" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">CORE STACK</text>
+</g>
+
+
+
+<g class="ro" style="animation-delay:0.50s">
+  <path d="M470 104V94H480 M672 94H682V104 M682 180V190H672 M480 190H470V180" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="486" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">BASE</text>
+  <text x="484" y="160" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">BKK</text>
+  <text x="486" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">BANGKOK, THAILAND</text>
+</g><g class="ro" style="animation-delay:0.62s">
+  <path d="M698 104V94H708 M900 94H910V104 M910 180V190H900 M708 190H698V180" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="714" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">UNIVERSITY</text>
+  <text x="712" y="160" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">KMUTNB</text>
+  <text x="714" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">NORTH BANGKOK</text>
+</g><g class="ro" style="animation-delay:0.74s">
+  <path d="M926 104V94H936 M1128 94H1138V104 M1138 180V190H1128 M936 190H926V180" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="942" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">FIELD</text>
+  <text x="940" y="160" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">BME</text>
+  <text x="942" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">BIOMEDICAL ENGINEERING</text>
+</g><g class="ro" style="animation-delay:0.86s">
+  <path d="M470 216V206H480 M672 206H682V216 M682 292V302H672 M480 302H470V292" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="486" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">LANGUAGES</text>
+  <text x="484" y="272" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">4</text>
+  <text x="486" y="290" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">PYTHON · C · C++ · HTML</text>
+</g><g class="ro" style="animation-delay:0.98s">
+  <path d="M698 216V206H708 M900 206H910V216 M910 292V302H900 M708 302H698V292" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="714" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">INSTRUMENTS</text>
+  <text x="712" y="272" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">7</text>
+  <text x="714" y="290" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">CLINICAL DEVICES</text>
+</g><g class="ro" style="animation-delay:1.10s">
+  <path d="M926 216V206H936 M1128 206H1138V216 M1138 292V302H1128 M936 302H926V292" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
+  <text x="942" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">FOCUS</text>
+  <text x="940" y="272" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">AI</text>
+  <text x="942" y="290" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">MACHINE LEARNING</text>
+</g>
+
+<circle cx="236" cy="244" r="4" fill="#0b5cad"/><text x="470" y="362" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.5" fill="#14161c">PYTHON  ·  C  ·  C++  ·  HTML</text><text x="470" y="386" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.5" fill="#14161c">NUMPY  ·  PANDAS  ·  MATPLOTLIB  ·  OPENCV</text><g class="scan" opacity="0"><rect x="0" y="14" width="80" height="412" fill="url(#scanTrail)"/><rect x="79" y="14" width="1.5" height="412" fill="#0b5cad"/></g>
+</svg>
